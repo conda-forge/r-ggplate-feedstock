@@ -3,7 +3,7 @@
 
 package:
   name: r-ggplate
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 059ab2dc96a6faf701275ed77cebbbfa91c6a3d86cbe3d6f0cf529461f855cbd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
